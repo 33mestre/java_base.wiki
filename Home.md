@@ -56,3 +56,6 @@
 
 ## 13. Attachments and Useful Links
 - [External Links and References](external-links-and-references): Additional resources and external documentation relevant to the project.
+
+### 14. Security
+- [Security Policy](./../blob/SECURITY.md): Details on the supported versions, reporting vulnerabilities, and general security practices.
