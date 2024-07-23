@@ -262,3 +262,285 @@ The API is documented using Swagger. You can access the interactive API document
     </configuration>
 </plugin>
 ```
+
+The `openapi/swagger.json` and `openapi/swagger.yaml` files are generated dynamically by the CI/CD process.
+
+### CI/CD Process to Generate Swagger Files
+
+#### Generating Swagger Files
+
+The following command is used to generate the Swagger files during the build process:
+
+mvn clean install swagger:generate
+
+#### Retrieving SHA of Files in CI/CD
+
+The following CI/CD configuration snippet retrieves the SHA of specified files and sets them as environment variables:
+
+```yml
+# Gets the SHA of specified files if they exist and sets them as environment variables
+# Files: CHANGELOG.md, .env, DIRECTORY.md, openapi/swagger.json, openapi/swagger.yaml
+
+- name: Get SHA of files if they exist
+  if: env.is_primary == 'true'
+  id: get-sha
+  run: |
+    # Function to get the SHA of a file and set it as an environment variable
+    get_sha() {
+      local file_path=$1
+      local var_name=$2
+      local sha=$(curl -s -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/${{ github.repository }}/contents/$file_path | jq -r .sha)
+      if [ "$sha" != "null" ]; then
+        echo "${var_name}=${sha}" >> $GITHUB_ENV
+      else
+        echo "${var_name}=" >> $GITHUB_ENV
+      fi
+    }
+
+    get_sha "CHANGELOG.md" "changelog_sha"
+    get_sha ".env" "env_sha"
+    get_sha "DIRECTORY.md" "directory_sha"
+    get_sha "openapi/swagger.json" "swagger_json_sha"
+    get_sha "openapi/swagger.yaml" "swagger_yaml_sha"
+  env:
+    GITHUB_TOKEN: ${{ secrets.TOKEN }}
+```
+
+## Controller Documentation
+
+### CurrencyConversionController
+
+This controller handles currency conversion operations and provides an endpoint for converting values between different currencies.
+
+```java
+/**
+ * Controller responsible for currency conversion operations.
+ * Provides endpoints for converting values between different currencies.
+ */
+@RestController
+@RequestMapping("/api/v1/conversions")
+@Api(value = "Currency Conversion Controller", description = "Currency conversion operations")
+public class CurrencyConversionController {
+
+    @Autowired
+    private CurrencyConversionService currencyConversionService;
+
+    /**
+     * Converts the source currency to the target currency.
+     * 
+     * @param source The source currency. Example: USD.
+     * @param target The target currency. Example: BRL.
+     * @param amount The amount to be converted. Example: 100.0.
+     * @return A {@link CurrencyConversionDTO} containing the conversion details.
+     * @throws BusinessException 
+     */
+    @GetMapping("/convert")
+    @ApiOperation(value = "Converts the source currency to the target currency", notes = "Returns the currency conversion details")
+    @ApiResponses(value = {
+            @ApiResponse(code = 200, message = "Successful operation", response = CurrencyConversionDTO.class),
+            @ApiResponse(code = 400, message = "Invalid input")
+    })
+    public CurrencyConversionDTO convertCurrency(
+            @RequestParam @ApiParam(value = "Source currency", example = "USD") Currency source, 
+            @RequestParam @ApiParam(value = "Target currency", example = "BRL") Currency target,
+            @RequestParam @ApiParam(value = "Amount to be converted", example = "100.0") double amount) throws BusinessException {
+        return currencyConversionService.convertCurrency(source, target, amount);
+    }
+}
+```
+
+The `CurrencyConversionController` class provides an endpoint for converting currency values. The Swagger annotations (`@Api`, `@ApiOperation`, `@ApiResponses`, and `@ApiParam`) are used to generate the Swagger documentation for this endpoint.
+
+### CurrencyConversionDTO
+
+This DTO represents the details about the currency conversion and includes various fields with Swagger annotations to describe the properties.
+
+```java
+/**
+ * DTO that represents details about the currency conversion.
+ */
+@ApiModel(description = "Details about the currency conversion")
+public class CurrencyConversionDTO {
+
+    @ApiModelProperty(value = "Source currency", example = "USD", required = true)
+    @NotNull(message = "Source currency cannot be null")
+    private Currency sourceCurrency;
+
+    @ApiModelProperty(value = "Target currency", example = "BRL", required = true)
+    @NotNull(message = "Target currency cannot be null")
+    private Currency targetCurrency;
+
+    @ApiModelProperty(value = "Conversion rate", example = "5.25", required = true)
+    @Positive(message = "Conversion rate must be positive")
+    private double conversionRate;
+
+    @ApiModelProperty(value = "Query date and time", example = "2024-07-12T18:12:24", required = true)
+    @PastOrPresent(message = "Query date cannot be in the future")
+    private LocalDateTime queryDate;
+    
+    @ApiModelProperty(value = "Amount to be converted", example = "100.0", required = true)
+    @Positive(message = "Amount must be greater than zero")
+    private double amount;
+
+    @ApiModelProperty(value = "Converted amount", example = "850.0", required = true)
+    @Positive(message = "Converted amount must be greater than zero")
+    private double convertedAmount;
+
+    // Default constructor
+    public CurrencyConversionDTO() {
+    }
+
+    // Constructor with all parameters
+    public CurrencyConversionDTO(Currency sourceCurrency, Currency targetCurrency, double conversionRate, LocalDateTime queryDate, double amount, double convertedAmount) {
+        this.sourceCurrency = sourceCurrency;
+        this.targetCurrency = targetCurrency;
+        this.conversionRate = conversionRate;
+        this.queryDate = queryDate;
+        this.amount = amount;
+        this.convertedAmount = convertedAmount;
+    }
+
+    // Getters and Setters
+    public Currency getSourceCurrency() {
+        return sourceCurrency;
+    }
+
+    public void setSourceCurrency(Currency sourceCurrency) {
+        this.sourceCurrency = sourceCurrency;
+    }
+
+    public Currency getTargetCurrency() {
+        return targetCurrency;
+    }
+
+    public void setTargetCurrency(Currency targetCurrency) {
+        this.targetCurrency = targetCurrency;
+    }
+
+    public double getConversionRate() {
+        return conversionRate;
+    }
+
+    public void setConversionRate(double conversionRate) {
+        this.conversionRate = conversionRate;
+    }
+
+    public LocalDateTime getQueryDate() {
+        return queryDate;
+    }
+
+    public void setQueryDate(LocalDateTime queryDate) {
+        this.queryDate = queryDate;
+    }
+
+    public double getAmount() {
+        return amount;
+    }
+
+    public void setAmount(double amount) {
+        this.amount = amount;
+    }
+
+    public double getConvertedAmount() {
+        return convertedAmount;
+    }
+
+    public void setConvertedAmount(double convertedAmount) {
+        this.convertedAmount = convertedAmount;
+    }
+
+    @Override
+    public String toString() {
+        return "CurrencyConversionDTO{" +
+                "sourceCurrency=" + sourceCurrency +
+                ", targetCurrency=" + targetCurrency +
+                ", conversionRate=" + conversionRate +
+                ", queryDate=" + queryDate +
+                ", amount=" + amount +
+                ", convertedAmount=" + convertedAmount +
+                '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+
+        CurrencyConversionDTO that = (CurrencyConversionDTO) o;
+
+        if (Double.compare(that.conversionRate, conversionRate) != 0) return false;
+        if (Double.compare(that.amount, amount) != 0) return false;
+        if (Double.compare(that.convertedAmount, convertedAmount) != 0) return false;
+        if (!sourceCurrency.equals(that.sourceCurrency)) return false;
+        if (!targetCurrency.equals(that.targetCurrency)) return false;
+        return queryDate.equals(that.queryDate);
+    }
+
+    @Override
+    public int hashCode() {
+        int result;
+        long temp;
+        result = sourceCurrency.hashCode();
+        result = 31 * result + targetCurrency.hashCode();
+        temp = Double.doubleToLongBits(conversionRate);
+        result = 31 * result + (int) (temp ^ (temp >>> 32));
+        result = 31 * result + queryDate.hashCode();
+        temp = Double.doubleToLongBits(amount);
+        result = 31 * result + (int) (temp ^ (temp >>> 32));
+        temp = Double.doubleToLongBits(convertedAmount);
+        result = 31 * result + (int) (temp ^ (temp >>> 32));
+        return result;
+    }
+}
+```
+
+The `CurrencyConversionDTO` class represents the details of the currency conversion. It includes fields such as source currency, target currency, conversion rate, query date, amount, and converted amount. The Swagger annotations (`@ApiModel` and `@ApiModelProperty`) are used to generate the Swagger documentation for this DTO.
+
+
+## Swagger Annotations Explained
+
+### CurrencyConversionController
+
+The `CurrencyConversionController` class uses several Swagger annotations to document the API endpoints.
+
+- `@RestController`: Indicates that this class is a REST controller.
+- `@RequestMapping("/api/v1/conversions")`: Specifies the base URL path for all endpoints in this controller.
+- `@Api`: Adds metadata about the controller for Swagger documentation.
+  - `value`: A brief description of the controller.
+  - `description`: A detailed description of the controller.
+
+#### convertCurrency Method
+
+- `@GetMapping("/convert")`: Maps HTTP GET requests to this method, handling requests to `/api/v1/conversions/convert`.
+- `@ApiOperation`: Adds metadata about the operation for Swagger documentation.
+  - `value`: A brief description of the operation.
+  - `notes`: Additional information about the operation.
+- `@ApiResponses`: Defines the possible responses for the operation.
+  - `@ApiResponse`: Describes a single response.
+    - `code`: The HTTP status code of the response.
+    - `message`: A brief description of the response.
+    - `response`: The class of the response object.
+- `@RequestParam`: Maps a request parameter to a method parameter.
+  - `@ApiParam`: Adds metadata about the parameter for Swagger documentation.
+    - `value`: A brief description of the parameter.
+    - `example`: An example value for the parameter.
+
+### CurrencyConversionDTO
+
+The `CurrencyConversionDTO` class uses several Swagger annotations to document the model.
+
+- `@ApiModel`: Adds metadata about the model for Swagger documentation.
+  - `description`: A brief description of the model.
+
+#### Fields
+
+- `@ApiModelProperty`: Adds metadata about a field for Swagger documentation.
+  - `value`: A brief description of the field.
+  - `example`: An example value for the field.
+  - `required`: Indicates whether the field is required.
+- `@NotNull`: Ensures that the field is not null.
+  - `message`: The error message if the validation fails.
+- `@Positive`: Ensures that the field is a positive number.
+  - `message`: The error message if the validation fails.
+- `@PastOrPresent`: Ensures that the field is a date in the past or present.
+  - `message`: The error message if the validation fails.
