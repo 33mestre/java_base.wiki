@@ -121,7 +121,7 @@ public class ResourceNotFoundException extends RuntimeException {
 - [.env File and Travis CI Settings](env-file-and-travis-ci-settings): Use of these files to configure the environment and CI integrations.
 
 ## 10. Best Practices
-- [Code Standards and Security](code-standards-and-security): Guidelines for maintaining code quality and security.
+- **Code Standards and Security**.
 - [Monitoring and Logging Practices](monitoring-and-logging-practices): Recommended techniques for monitoring and logging in the project.
 
 ## 11. Legal and Licensing

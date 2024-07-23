@@ -90,7 +90,7 @@ The Currency Conversion API project aims to provide a robust, scalable, and well
 
 ## 1. Introduction to the Project
 - [Overview](overview): Presentation of the project, highlighting its purpose and the context in which it is embedded.
-- [Project Objectives](project-objectives): Enumeration of the main objectives that the project aims to achieve.
+- **Project Objectives**.
 - [Scope and Functionalities](scope-and-functionalities): Description of the main functionalities offered by the project and its scope of operation.
 
 ## 2. Configuration and Installation

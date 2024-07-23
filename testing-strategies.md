@@ -1,5 +1,3 @@
-### testing-strategies.md
-
 # Testing Strategies
 
 The project follows a comprehensive testing strategy that includes unit tests, integration tests, and end-to-end (E2E) tests to ensure the robustness and reliability of the application.
@@ -183,7 +181,7 @@ By combining unit tests, integration tests, and E2E tests, we can ensure the rob
 - [Database Management](database-management): Strategies and practices for efficient management of the database used by the project.
 
 ## 7. Testing
-- [Testing Strategies](testing-strategies): Approach and methods used to test the software, including unit, integration, and E2E tests.
+- **Testing Strategies**.
 - [Testing Tools](testing-tools): Description of the testing tools used in the project and how to configure them.
 
 ## 8. CI/CD and Automations

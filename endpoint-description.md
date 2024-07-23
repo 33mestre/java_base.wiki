@@ -577,7 +577,7 @@ The `CurrencyConversionDTO` class uses several Swagger annotations to document t
 - [Javadoc Documentation](javadoc-documentation): Information on the Javadoc documentation generated for the project.
 
 ## 6. Endpoints and Database
-- [Endpoint Description](endpoint-description): Details of the available API endpoints, including methods, parameters, and usage examples.
+- **Endpoint Description**.
 - [Database Management](database-management): Strategies and practices for efficient management of the database used by the project.
 
 ## 7. Testing

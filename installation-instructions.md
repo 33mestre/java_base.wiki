@@ -258,7 +258,7 @@ You can use any Java IDE like Eclipse, IntelliJ IDEA, or VS Code to import the p
 
 ## 2. Configuration and Installation
 - [Initial Configurations](initial-configurations): Steps required to set up the development or production environment.
-- [Installation Instructions](installation-instructions): Detailed procedures for installing the project in different environments.
+- **Installation Instructions**.
 - [Docker Configuration](docker-configuration): Specifications on how to configure and use Docker for the project.
 
 ## 3. Project Structure

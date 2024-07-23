@@ -104,7 +104,7 @@ script:
 ## 9. Configuration Files
 - [.gitignore, .editorconfig and project.properties](gitignore-and-editorconfig-and-project-properties): Utility of these files to maintain code consistency and quality.
 - [Maven Wrapper and application.properties](maven-wrapper-and-application-properties): Explanation of how these files help standardize the development environment.
-- [.env File and Travis CI Settings](env-file-and-travis-ci-settings): Use of these files to configure the environment and CI integrations.
+- **.env File and Travis CI Settings**.
 
 ## 10. Best Practices
 - [Code Standards and Security](code-standards-and-security): Guidelines for maintaining code quality and security.

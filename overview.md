@@ -94,7 +94,7 @@ The Currency Conversion API project is a comprehensive example of modern Java ap
 [Wiki Main Page](home)
 
 ## 1. Introduction to the Project
-- [Overview](overview): Presentation of the project, highlighting its purpose and the context in which it is embedded.
+- **Overview**.
 - [Project Objectives](project-objectives): Enumeration of the main objectives that the project aims to achieve.
 - [Scope and Functionalities](scope-and-functionalities): Description of the main functionalities offered by the project and its scope of operation.
 

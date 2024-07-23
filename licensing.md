@@ -114,7 +114,7 @@ Thank you for contributing to and using the **Currency Conversion Project**. If 
 - [Monitoring and Logging Practices](monitoring-and-logging-practices): Recommended techniques for monitoring and logging in the project.
 
 ## 11. Legal and Licensing
-- [Licensing](licensing): Information about the rights and restrictions associated with the use of the software.
+- **Licensing**.
 - [Terms of Use](terms-of-use): Information about the terms and conditions for using the software.
 
 ## 12. Projections and Innovations

@@ -28,7 +28,7 @@ By using these scripts, you can easily set up and run the application in a Docke
 ## 2. Configuration and Installation
 - [Initial Configurations](initial-configurations): Steps required to set up the development or production environment.
 - [Installation Instructions](installation-instructions): Detailed procedures for installing the project in different environments.
-- [Docker Configuration](docker-configuration): Specifications on how to configure and use Docker for the project.
+- **Docker Configuration**.
 
 ## 3. Project Structure
 - [Folder Structure](./../blob/master/DIRECTORY.md): Description of the organization of the project directories.

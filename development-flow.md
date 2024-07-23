@@ -78,7 +78,7 @@ By following this development flow, the Currency Conversion API project maintain
 - [Project Architecture](./../blob/master/ARCHITECTURE.md): Explanation of the architecture used, including design patterns and technical decisions.
 
 ## 4. Development
-- [Development Flow](development-flow): Description of the development process adopted, including planning, coding, and review stages.
+- **Development Flow**.
 - [Contributors and Authors](./../blob/master/AUTHORS.md): Recognition of the contributors to the project.
 - [Contributions](./../blob/master/CONTRIBUTING.md): Guidelines on how to contribute to the project, including code standards and pull request requirements, tips and best practices.
 - [Code of Conduct](./../blob/master/CODE_OF_CONDUCT.md): Behavioral guidelines expected for the project community.

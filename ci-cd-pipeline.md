@@ -362,7 +362,7 @@ The CI/CD pipeline for the Currency Conversion API project includes various auto
 - [Testing Tools](testing-tools): Description of the testing tools used in the project and how to configure them.
 
 ## 8. CI/CD and Automations
-- [CI/CD Pipeline](ci-cd-pipeline): Explanation of the continuous integration and delivery pipeline, detailing each stage and its function.
+- **CI/CD Pipeline**.
 - [Automations and Artifact Generation](automations-and-artifact-generation): Description of the automations incorporated into the CI/CD, including documentation generation and build artifacts.
 
 ## 9. Configuration Files

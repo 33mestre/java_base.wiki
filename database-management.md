@@ -138,7 +138,7 @@ The H2 database is a powerful tool for development, providing a quick and effici
 
 ## 6. Endpoints and Database
 - [Endpoint Description](endpoint-description): Details of the available API endpoints, including methods, parameters, and usage examples.
-- [Database Management](database-management): Strategies and practices for efficient management of the database used by the project.
+- **Database Management**.
 
 ## 7. Testing
 - [Testing Strategies](testing-strategies): Approach and methods used to test the software, including unit, integration, and E2E tests.

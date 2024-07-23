@@ -115,7 +115,7 @@ Using these testing tools, we can write comprehensive tests that cover various a
 
 ## 7. Testing
 - [Testing Strategies](testing-strategies): Approach and methods used to test the software, including unit, integration, and E2E tests.
-- [Testing Tools](testing-tools): Description of the testing tools used in the project and how to configure them.
+- **Testing Tools**.
 
 ## 8. CI/CD and Automations
 - [CI/CD Pipeline](ci-cd-pipeline): Explanation of the continuous integration and delivery pipeline, detailing each stage and its function.

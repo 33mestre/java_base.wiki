@@ -116,7 +116,7 @@ Thank you for using the **Currency Conversion Project**. Your compliance with th
 
 ## 11. Legal and Licensing
 - [Licensing](licensing): Information about the rights and restrictions associated with the use of the software.
-- [Terms of Use](terms-of-use): Information about the terms and conditions for using the software.
+- **Terms of Use**.
 
 ## 12. Projections and Innovations
 - [Future Plans](./../blob/master/FUTURE.md): Discussion on functionalities and improvements considered for future versions of the project.

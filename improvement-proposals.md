@@ -111,7 +111,7 @@ We value the input and contributions of our community. Your suggestions and prop
 
 ## 12. Projections and Innovations
 - [Future Plans](./../blob/master/FUTURE.md): Discussion on functionalities and improvements considered for future versions of the project.
-- [Improvement Proposals](improvement-proposals): Space for the community to suggest and debate improvements and innovations.
+- **Improvement Proposals**.
 
 ## 13. Attachments and Useful Links
 - [External Links and References](external-links-and-references): Additional resources and external documentation relevant to the project.

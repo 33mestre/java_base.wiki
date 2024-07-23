@@ -140,7 +140,7 @@ print(f"Deleted temporary file {temp_md}")
 
 ## 8. CI/CD and Automations
 - [CI/CD Pipeline](ci-cd-pipeline): Explanation of the continuous integration and delivery pipeline, detailing each stage and its function.
-- [Automations and Artifact Generation](automations-and-artifact-generation): Description of the automations incorporated into the CI/CD, including documentation generation and build artifacts.
+- **Automations and Artifact Generation**.
 
 ## 9. Configuration Files
 - [.gitignore, .editorconfig and project.properties](gitignore-and-editorconfig-and-project-properties): Utility of these files to maintain code consistency and quality.

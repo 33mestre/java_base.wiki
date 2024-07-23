@@ -1,6 +1,6 @@
-# Useful Links
+# External Links and References
 
-## Documentation
+## Documentation - Useful Links
 
 - [Spring Boot Documentation](https://spring.io/projects/spring-boot)
 - [Docker Documentation](https://docs.docker.com/)
@@ -16,7 +16,7 @@
 - [Mockito Documentation](https://site.mockito.org/)
 - [AssertJ Documentation](https://assertj.github.io/doc/)
 
-## References
+## References Links
 
 - "Spring Boot in Action" by Craig Walls
 - "Effective Java" by Joshua Bloch
@@ -98,7 +98,7 @@
 - [Improvement Proposals](improvement-proposals): Space for the community to suggest and debate improvements and innovations.
 
 ## 13. Attachments and Useful Links
-- [External Links and References](external-links-and-references): Additional resources and external documentation relevant to the project.
+- **External Links and References**.
 
 ### 14. Security
 - [Security Policy](./../blob/SECURITY.md): Details on the supported versions, reporting vulnerabilities, and general security practices.

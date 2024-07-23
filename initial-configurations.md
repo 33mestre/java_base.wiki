@@ -28,7 +28,7 @@ This project provides a straightforward setup process, allowing you to run the a
 - [Scope and Functionalities](scope-and-functionalities): Description of the main functionalities offered by the project and its scope of operation.
 
 ## 2. Configuration and Installation
-- [Initial Configurations](initial-configurations): Steps required to set up the development or production environment.
+- **Initial Configurations**.
 - [Installation Instructions](installation-instructions): Detailed procedures for installing the project in different environments.
 - [Docker Configuration](docker-configuration): Specifications on how to configure and use Docker for the project.
 

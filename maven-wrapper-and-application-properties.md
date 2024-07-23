@@ -168,7 +168,7 @@ swagger.paths-to-match=/**
 
 ## 9. Configuration Files
 - [.gitignore, .editorconfig and project.properties](gitignore-and-editorconfig-and-project-properties): Utility of these files to maintain code consistency and quality.
-- [Maven Wrapper and application.properties](maven-wrapper-and-application-properties): Explanation of how these files help standardize the development environment.
+- **Maven Wrapper and application.properties**.
 - [.env File and Travis CI Settings](env-file-and-travis-ci-settings): Use of these files to configure the environment and CI integrations.
 
 ## 10. Best Practices

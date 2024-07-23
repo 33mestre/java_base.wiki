@@ -147,7 +147,7 @@ By following these logging and development practices, you can ensure that your c
 
 ## 10. Best Practices
 - [Code Standards and Security](code-standards-and-security): Guidelines for maintaining code quality and security.
-- [Monitoring and Logging Practices](monitoring-and-logging-practices): Recommended techniques for monitoring and logging in the project.
+- **Monitoring and Logging Practices**.
 
 ## 11. Legal and Licensing
 - [Licensing](licensing): Information about the rights and restrictions associated with the use of the software.
