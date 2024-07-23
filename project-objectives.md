@@ -104,6 +104,7 @@ The Currency Conversion API project aims to provide a robust, scalable, and well
 
 ## 4. Development
 - [Development Flow](development-flow): Description of the development process adopted, including planning, coding, and review stages.
+- [Apache Camel Integration](apache-camel-integration): Guide on integrating Apache Camel into the project, including configuration and usage.
 - [Contributors and Authors](./../blob/master/AUTHORS.md): Recognition of the contributors to the project.
 - [Contributions](./../blob/master/CONTRIBUTING.md): Guidelines on how to contribute to the project, including code standards and pull request requirements, tips and best practices.
 - [Code of Conduct](./../blob/master/CODE_OF_CONDUCT.md): Behavioral guidelines expected for the project community.
