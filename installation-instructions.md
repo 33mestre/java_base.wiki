@@ -35,16 +35,16 @@ To run the project using Docker, execute the `index.bat` script for Windows or t
 
 Each option in the menu calls the corresponding script that manages the specific Docker container:
 
-- **[1] Server**: Java Spring Server on port 80 and H2 DB Server on port 8092.
-- **[2] Console**: Docker environment to run a Java console application, allowing testing of the Currency Conversion API application.
-- **[3] DB**: DB Tester Installation and Execution Script (SELECT CURRENCY_CONVERSIONS from H2 DB).
-- **[4] Directory**: Script to generate the DIRECTORY.md file.
-- **[5] Changelog**: Script that:
-  - Obtains the list of Git commits in the format: hash, date, author, and message.
-  - Defines and increments the project version according to the commits.
-  - Updates the 'CHANGELOG.md' file with a detailed log of all changes.
-  - Updates the '.env' file with the new project version.
-  - Ignores commits containing the keyword "AUTO_COMMIT".
+> - **[1] Server**: Java Spring Server on port 80 and H2 DB Server on port 8092.
+> - **[2] Console**: Docker environment to run a Java console application, allowing testing of the Currency Conversion API application.
+> - **[3] DB**: DB Tester Installation and Execution Script (SELECT CURRENCY_CONVERSIONS from H2 DB).
+> - **[4] Directory**: Script to generate the DIRECTORY.md file.
+> - **[5] Changelog**: Script that:
+    - Obtains the list of Git commits in the format: hash, date, author, and message.
+    - Defines and increments the project version according to the commits.
+    - Updates the 'CHANGELOG.md' file with a detailed log of all changes.
+    - Updates the '.env' file with the new project version.
+    - Ignores commits containing the keyword "AUTO_COMMIT".
 
 ### Additional Script Features
 
