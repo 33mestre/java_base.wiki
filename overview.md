@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Currency Conversion API is a Java-based REST API designed for currency conversion. This project serves as a foundational Java project that will be maintained on GitHub for educational and reference purposes. It demonstrates key concepts of API development, integration with external services, and data persistence using an embedded database, all within a Dockerized environment.
+The Currency Conversion API is a Java-based REST API designed for currency conversion. This project serves as an educational and reference Java project maintained on GitHub. It demonstrates key concepts of API development, including integration with external services, data persistence using an embedded database, and route management with Apache Camel. The entire project is containerized using Docker for ease of deployment and scalability. The project is designed to be easily extensible, maintainable, and deployable across various environments, including Windows, Linux, and Unix.
 
 ## Purpose
 
@@ -22,6 +22,7 @@ The Currency Conversion API offers the following functionalities:
 - **API Framework:** Spring Boot (or any chosen REST framework)
 - **Database:** Embedded database (e.g., H2)
 - **Containerization:** Docker
+- **Integration Framework:** Apache Camel for managing routes and integration with external services
 - **CI/CD:** GitHub Actions for automated testing, building, and deployment
 
 ## Key Features
