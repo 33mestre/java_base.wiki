@@ -12,16 +12,21 @@ The Currency Conversion API project serves as a foundational Java application, p
 - **Data Persistence**: Stores query information, including date, time, conversion rate, and input currencies, in an embedded H2 database.
 - **API Response**: Returns the conversion rate obtained from the external service.
 
-### 2. Dockerized Environment
+### 2. Apache Camel Integration
+- **Route Definition**: Defines routes for fetching exchange rates and performing currency conversions.
+- **Processing and Transformation**: Uses Camel processors to handle the transformation and enrichment of messages.
+- **Error Handling**: Implements error handling strategies within Camel routes to manage exceptions and ensure reliability.
+
+### 3. Dockerized Environment
 - **Containerization**: The entire application, including the API and database, is containerized using Docker.
 - **Cross-Platform Support**: Provides shell scripts (`.sh`) and batch scripts (`.bat`) to facilitate execution on different operating systems.
 
-### 3. Continuous Integration and Continuous Delivery (CI/CD)
+### 4. Continuous Integration and Continuous Delivery (CI/CD)
 - **Automated Pipelines**: Uses GitHub Actions to automate testing, building, and deployment processes.
 - **Documentation Generation**: Automatically generates and updates documentation files, such as `CHANGELOG.md`, `.env`, `swagger.json`, `swagger.yaml`, and `DIRECTORY.md`.
 - **Testing and Validation**: Runs unit tests, integration tests, and E2E tests to ensure code quality.
 
-### 4. Multi-Application Support
+### 5. Multi-Application Support
 - **Console Terminal**: Provides a console terminal (`index.sh` and `index.bat`) to access various Dockerized applications, including:
   - **Server**: Java Spring server.
   - **Console**: Currency conversion client.
@@ -29,17 +34,18 @@ The Currency Conversion API project serves as a foundational Java application, p
   - **Directory**: Generates and views the `DIRECTORY.md` file.
   - **Changelog**: Generates and views the project changelog.
 
-### 5. Internationalization
+### 6. Internationalization
 - **Configurable Language Support**: Supports internationalization by configuring the `project.properties` file.
 - **Message Localization**: Allows messages and labels to be translated into different languages.
 
-### 6. Project Documentation and Licensing
+### 7. Project Documentation and Licensing
 - **Detailed Documentation**: Includes comprehensive documentation on project architecture, development flow, API specifications, and more.
 - **Licensing**: Dual-licensed under MIT and Apache 2.0 licenses.
 
-### 7. Future Enhancements
+### 8. Future Enhancements
 - **FUTURE.md**: Maintains a file outlining planned enhancements and future developments.
 - **Community Contributions**: Encourages community contributions and discussions on improvement proposals.
+
 
 ## Summary
 
