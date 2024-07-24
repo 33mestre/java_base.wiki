@@ -7,12 +7,22 @@ The `.gitignore` file is used to specify which files or directories Git should i
 Example .gitignore configuration:
 
 ```yml
-# Maven
+# ---------------------------------
+# Maven: Ignore target directory and Maven wrapper files.
+# ---------------------------------
 target/
 !.mvn/wrapper/maven-wrapper.jar
 
-# IDEs and editors
-.idea
+# ---------------------------------
+# Gradle: Ignore build directory and Gradle cache.
+# ---------------------------------
+build/
+.gradle/
+
+# ---------------------------------
+# IDEs and editors: Ignore project-specific settings for various IDEs.
+# ---------------------------------
+.idea/
 *.iml
 .vscode/
 *.sublime-workspace
@@ -20,17 +30,25 @@ target/
 .factorypath
 .project
 
-# Logs
+# ---------------------------------
+# Logs: Ignore log files.
+# ---------------------------------
 logs/
 *.log
 
-# Java
+# ---------------------------------
+# Java: Ignore compiled Java class files.
+# ---------------------------------
 *.class
 
-# MAC OS
+# ---------------------------------
+# macOS: Ignore macOS-specific files.
+# ---------------------------------
 .DS_Store
 
-# Eclipse
+# ---------------------------------
+# Eclipse: Ignore Eclipse project-specific settings.
+# ---------------------------------
 .metadata/
 .settings/
 bin/
@@ -42,27 +60,90 @@ tmp/
 local.properties
 .recommenders
 
-# Intellij
+# ---------------------------------
+# IntelliJ: Ignore IntelliJ project-specific settings.
+# ---------------------------------
 *.ipr
 *.iws
 *.idea/
 *.iml
 out/
 
-# VS Code
+# ---------------------------------
+# VS Code: Ignore Visual Studio Code project-specific settings.
+# ---------------------------------
 .vscode/
 
-# Other
-*.local
+# ---------------------------------
+# Node.js: Ignore Node.js modules and debug log files.
+# ---------------------------------
 node_modules/
 npm-debug.log
 yarn-error.log
+
+# ---------------------------------
+# Environment variables: Ignore environment-specific variable files.
+# ---------------------------------
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
+# ---------------------------------
+# Python: Ignore virtual environment directories and Python cache files.
+# ---------------------------------
 **/venv/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------------------------------
+# Go: Ignore Go binary and vendor directories.
+# ---------------------------------
+bin/
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# ---------------------------------
+# System files: Ignore system-specific files.
+# ---------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------------
+# Backup files: Ignore backup files.
+# ---------------------------------
+*.bak
+*.old
+*.orig
+*.swp
+*~
+
+# ---------------------------------
+# Caches: Ignore cache directories and test coverage results.
+# ---------------------------------
+.cache
+.pytest_cache/
+coverage/
+.nyc_output/
+.pnpm-debug.log*
+.pnpm-store/
 ````
 
 ## .editorconfig

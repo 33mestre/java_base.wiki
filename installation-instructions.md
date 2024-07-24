@@ -9,6 +9,8 @@ To clone the project repository, follow these steps:
 ```sh
 git clone https://github.com/33mestre/java_base.git
 cd java_base
+chmod +x index.sh
+chmod +x scripts/*.sh
 ```
 
 ## Running with Docker
