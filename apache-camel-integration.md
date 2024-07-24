@@ -972,4 +972,3 @@ By using Apache Camel, we achieve a more modular and maintainable integration ap
 
 ### 14. Security
 - [Security Policy](./../blob/SECURITY.md): Details on the supported versions, reporting vulnerabilities, and general security practices.
-
